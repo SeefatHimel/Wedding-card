@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import InvitationPanels from './components/InvitationPanels'
 import SectionNav from './components/SectionNav'
 import { invitationSections, galleryImages } from './data/invitation'
@@ -47,6 +48,7 @@ function App() {
           <InvitationPanels sections={invitationSections} galleryImages={galleryImages} activeSection={activeSection} />
         </div>
       </main>
+      <Analytics />
     </div>
   )
 }
