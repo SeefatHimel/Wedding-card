@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="H and P">
   <rect width="64" height="64" rx="16" fill="#27090d"/>
-  <path d="M32 10c5 8 5 16 0 24-5-8-5-16 0-24Z" fill="#f2c98a"/>
-  <path d="M14 34c9-3 17 0 22 8-9 2-17-1-22-8ZM50 34c-9-3-17 0-22 8 9 2 17-1 22-8Z" fill="#b9813a"/>
-  <circle cx="32" cy="35" r="10" fill="#f2c98a"/>
-  <path d="M27 29h3v4h4v-4h3v12h-3v-5h-4v5h-3V29Z" fill="#27090d"/>
+  <path d="M32 53S13 42 13 27c0-6.5 4.3-11 10.4-11 3.8 0 6.9 2 8.6 5 1.7-3 4.8-5 8.6-5C46.7 16 51 20.5 51 27c0 15-19 26-19 26Z" fill="#f2c98a"/>
+  <text x="32" y="35" fill="#27090d" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="-1.5" text-anchor="middle">H&amp;P</text>
 </svg>
