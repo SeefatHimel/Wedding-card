@@ -44,7 +44,7 @@ export const invitationSections = [
     cards: [
       {
         heading: 'Venue',
-        body: 'Green Garden\nRooftop Lounge, Restaurant & Banquet Hall\n10th Floor (Lift-10), 4/2 Daffodil Plaza\nSobhanbag, Dhanmondi-27, Dhaka',
+        body: 'Green Garden\nRooftop Lounge, Restaurant & Banquet Hall\n9th Floor (Lift-9), 4/2 Daffodil Plaza\nSobhanbag, Dhanmondi-27, Dhaka',
       },
       {
         heading: 'Time',
